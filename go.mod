@@ -1,6 +1,6 @@
 module github.com/mackerelio-labs/check-mackerel-metric
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/alexflint/go-arg v1.4.3
@@ -20,6 +20,6 @@ require (
 	github.com/mackerelio/golib v1.2.1 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
-	golang.org/x/text v0.9.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.0 // indirect
 )
